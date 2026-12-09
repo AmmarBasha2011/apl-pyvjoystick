@@ -1,20 +1,20 @@
 {
-  "name": "pyvjoystick",
-  "package": "pyvjoystick",
-  "version": "1.0.0",
-  "title": "مكتبة pyvjoystick — مكتبة pyvjoystick للغة APL للغة APL",
-  "description": "مكتبة pyvjoystick للغة APL. كلمات عربية للغة APL تلف حزمة pyvjoystick.",
-  "entry": "pyvjoystick_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyvjoystick"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyvjoystick"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyvjoystick"
+ "name": "pyvjoystick",
+ "package": "pyvjoystick",
+ "version": "1.0.0",
+ "title": "مكتبة pyvjoystick للغة APL",
+ "description": "مكتبة pyvjoystick للغة APL. كلمات عربية للغة APL تلف حزمة pyvjoystick.",
+ "entry": "pyvjoystick_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyvjoystick"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyvjoystick"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyvjoystick"
 }
