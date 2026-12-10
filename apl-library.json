@@ -3,7 +3,7 @@
  "package": "pyvjoystick",
  "version": "1.0.0",
  "title": "مكتبة pyvjoystick للغة APL",
- "description": "مكتبة pyvjoystick للغة APL. كلمات عربية للغة APL تلف حزمة pyvjoystick.",
+ "description": "محاكاة أذرع التحكّم على ويندوز بأسماء عربية: المحاور والأزرار.",
  "entry": "pyvjoystick_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
